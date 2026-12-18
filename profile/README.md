@@ -1,25 +1,37 @@
-<p align="center"><img src="https://raw.githubusercontent.com/openses-email/.github/main/profile/logo.png" width="80" alt="OpenSES logo"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/openses-email/.github/main/profile/logo.png" width="88" alt="OpenSES mascot"></p>
 
-# OpenSES
+<h1 align="center">OpenSES</h1>
 
-**Open-source email on your own Amazon SES.**
+<p align="center"><strong>The open-source email platform for founders.</strong><br>
+An open-source alternative to Loops, Resend, SendGrid, Mailgun and Postmark, running on your own Amazon SES.</p>
 
-OpenSES adds what Amazon SES leaves out: a send API, templates, signed webhooks, a searchable email log, suppressions, a shared inbox for receiving and replying, contacts with topics and segments, campaigns with one-click unsubscribe, and drip or sales automations. Email always goes out through your own AWS account, so you pay Amazon's price ($0.10 per 1,000 emails) and the domain reputation stays yours.
+<p align="center"><a href="https://openses.email">Website</a> · <a href="https://openses.email/docs">Docs</a> · <a href="https://openses.email/self-host">Self-host</a> · <a href="https://app.openses.email">Dashboard</a></p>
 
-[Website](https://openses.email) · [Docs](https://openses.email/docs) · [Dashboard](https://app.openses.email) · [Self-host](https://openses.email/self-host)
+OpenSES puts everything a product sends in one place:
 
-## Use OpenSES from your AI tools and automations
+- **Transactional email:** verification codes, receipts and password resets, sent from your app through the API or SMTP, grouped by kind.
+- **Campaigns:** one email to a topic or segment, sent now or scheduled, with one-click unsubscribe.
+- **Automations:** emails timed per person, such as onboarding, trial reminders and win-back.
+- **Shared inbox:** `hi@` and `support@` addresses your team and AI agents can read, draft and reply from.
+- **Templates, contacts, segments, signed webhooks and a searchable email log.**
+
+Email goes out through your own AWS account, so you pay Amazon's price ($0.10 per 1,000 emails) and the sending reputation stays yours. Self-hosting is free.
+
+## Repositories
 
 | Repository | What it is |
 | --- | --- |
-| [mcp-server](https://github.com/openses-email/mcp-server) | The MCP server for Claude, ChatGPT, Cursor and other assistants: remote at `https://api.openses.email/mcp`, or `npx -y openses-mcp` and a Claude Desktop extension |
-| [plugin](https://github.com/openses-email/plugin) | The Claude plugin: MCP server, skill, and `/openses:inbox`, `/openses:delivery`, `/openses:health` |
-| [agent-skill](https://github.com/openses-email/agent-skill) | The agent skill: `npx skills add openses-email/agent-skill` |
-| [n8n-nodes-openses](https://github.com/openses-email/n8n-nodes-openses) | n8n nodes for sending, contacts, automations, the inbox, and a trigger for delivery and inbound-mail events |
+| [openses](https://github.com/openses-email/openses) | The platform: dashboard, API and self-hosting setup |
+| [mcp-server](https://github.com/openses-email/mcp-server) | MCP server for Claude, ChatGPT, Cursor and other assistants: remote at `https://api.openses.email/mcp`, or `npx -y openses-mcp` |
+| [plugin](https://github.com/openses-email/plugin) | Claude plugin: MCP server, skill, and `/openses:inbox`, `/openses:delivery`, `/openses:health` |
+| [agent-skill](https://github.com/openses-email/agent-skill) | Agent skill: `npx skills add openses-email/agent-skill` |
+| [openses-node](https://github.com/openses-email/openses-node) | TypeScript SDK: `npm install openses-sdk` |
+| [cli](https://github.com/openses-email/cli) | Command line: `npm install -g openses-cli` |
+| [n8n-nodes-openses](https://github.com/openses-email/n8n-nodes-openses) | n8n nodes for sending, contacts, automations and the inbox, plus a trigger for delivery and inbound mail |
 
 ## Things to ask your assistant
 
-> What came into support@ today? Draft replies for the billing questions.
+> Go through support@ and save draft replies for the billing questions.
 
 > Did my email to dana@example.com arrive? If not, why?
 
